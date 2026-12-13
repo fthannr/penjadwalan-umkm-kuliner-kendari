@@ -113,10 +113,4 @@ if st.button("Analisis", type="primary"):
                      .assign(premis=lambda d: d["premis"].apply(" ∧ ".join)), hide_index=True, width="stretch")
     st.caption("Alat bantu keputusan. Selalu utamakan pengumuman resmi PLN.")
 
-with st.expander("Tentang sistem dan keterbatasan"):
-    st.markdown(
-        "- **Data:** profil UMKM bersifat sintetis (dibuat dengan bantuan AI); jadwal pemadaman dikumpulkan dari pemberitaan, "
-        "bukan data resmi PLN.\n"
-        f"- **Label:** {cfg.get('mode_label', '-')}.\n"
-        "- **Metode:** Naive Bayes dan Random Forest memprediksi prioritas; forward chaining dengan certainty factor menyusun rekomendasi.\n"
-        "- Hasil adalah alat bantu, bukan jaminan. Nilai CF aturan merupakan keputusan rancangan peneliti.")
+
