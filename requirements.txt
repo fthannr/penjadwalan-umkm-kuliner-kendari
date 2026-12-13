@@ -2,4 +2,4 @@ streamlit==1.68.0
 pandas
 numpy
 joblib
-scikit-learn==GANTI_DENGAN_VERSI_DARI_NOTEBOOK
+scikit-learn==1.6.1
