@@ -1,0 +1,82 @@
+{
+  "fitur": [
+    "jenis_kuliner",
+    "ketergantungan_listrik",
+    "punya_genset",
+    "bahan_mudah_rusak",
+    "jenis_pemadaman",
+    "durasi_kat",
+    "jam_mulai_kat",
+    "overlap_jam_sibuk"
+  ],
+  "kategori": {
+    "ketergantungan_listrik": [
+      "rendah",
+      "sedang",
+      "tinggi"
+    ],
+    "punya_genset": [
+      "tidak",
+      "ya"
+    ],
+    "bahan_mudah_rusak": [
+      "tidak",
+      "ya"
+    ],
+    "jenis_pemadaman": [
+      "bergilir",
+      "terencana",
+      "gangguan"
+    ],
+    "durasi_kat": [
+      "kurang_2",
+      "2_3",
+      "3_4",
+      "4_atau_lebih"
+    ],
+    "jam_mulai_kat": [
+      "dini_hari",
+      "pagi",
+      "siang",
+      "sore",
+      "malam"
+    ],
+    "overlap_jam_sibuk": [
+      "tidak",
+      "ya"
+    ],
+    "jenis_kuliner": [
+      "kafe",
+      "katering",
+      "kedai_kopi",
+      "kedai_mie",
+      "kerupuk_ikan",
+      "kuliner_kemasan",
+      "makanan_ringan",
+      "minuman",
+      "olahan_sagu",
+      "resto_bebek",
+      "resto_cepat_saji",
+      "resto_seafood",
+      "rumah_makan",
+      "rumah_makan_seafood",
+      "toko_kue",
+      "toko_kue_tradisional",
+      "toko_roti",
+      "warung_bakso",
+      "warung_makan",
+      "warung_nasi",
+      "warung_sate",
+      "warung_seafood"
+    ]
+  },
+  "label": [
+    "rendah",
+    "sedang",
+    "tinggi"
+  ],
+  "model_terpilih": "random_forest",
+  "mode_label": "pakar",
+  "ambang_cf": 0.2,
+  "min_overlap_menit": 30
+}
